@@ -1,9 +1,9 @@
-name: Playwright Tests
+name: OrangeHRM Playwright Tests
 on:
   push:
-    branches: [ main, master ]
+    branches: [ Main, master ]
   pull_request:
-    branches: [ main, master ]
+    branches: [ Main, master ]
 jobs:
   test:
     timeout-minutes: 60
